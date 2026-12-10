@@ -1,7 +1,7 @@
 {
   "format": "vrca-racing",
   "version": 10,
-  "exportedAt": "2026-12-10T02:37:14.376Z",
+  "exportedAt": "2026-12-10T02:41:50.172Z",
   "data": {
     "races": [
       {
@@ -4668,7 +4668,7 @@
       },
       {
         "id": "mxgy4zobmb1rwqg",
-        "date": "2026-12-10",
+        "date": "2026-11-11",
         "name": "立冬ステークス",
         "course": "ケンターキー競馬場",
         "surface": "ダート",
