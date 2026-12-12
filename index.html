@@ -101,7 +101,13 @@ body.shared-loading #sharedReload{opacity:.65;cursor:progress}
 </nav>
 <main>
 <section id="home" class="page active"><div class="bar"><h2>開催状況</h2><div class="actions"><button onclick="show('races');newRace()" class="primary">＋ レース入力</button></div></div><div class="dashboard-shortcuts"><button onclick="show('prediction')">🔮 出走表CSV予想</button><button onclick="show('relations')">💕 馬の相関図</button><button onclick="show('insights')">📊 戦績研究</button><button onclick="show('resultsPaper')">📰 結果新聞</button><button onclick="show('manage')">⚙️ バックアップ</button></div><div class="grid" id="dashboard"></div><div class="split"><div class="panel"><h3>騎手リーディング TOP 5</h3><div class="tablewrap" id="topJ"></div></div><div class="panel"><h3>馬リーディング TOP 5</h3><div class="tablewrap" id="topH"></div></div></div><div class="panel"><h3>馬主リーディング TOP 5</h3><div class="tablewrap" id="topO"></div></div><div class="panel"><h3>最近のレース</h3><div id="latest"></div></div></section>
-<section id="races" class="page"><div class="bar"><h2>各レース</h2><button class="primary" onclick="newRace()">＋ レースを登録</button></div><div class="panel hide" id="raceEditor"><div class="bar"><h3 id="editorTitle">レース入力</h3><button onclick="closeEditor()">閉じる</button></div><div class="fields"><label>開催日<input type="date" id="raceDate"></label><label>レース名<input id="raceName" placeholder="例：第1回 東京杯 GIII"></label><label>競馬場<select id="raceCourse" onchange="updateCourseSelect('raceCourse','raceSurface','raceDistance')"></select></label><label>馬場<select id="raceSurface" onchange="updateDistanceSelect('raceCourse','raceSurface','raceDistance')"></select></label><label>馬場状態<select id="raceGround"><option value="">未設定</option><option>良</option><option>稍重</option><option>重</option><option>不良</option></select></label><label>コース・距離<select id="raceDistance" onchange="refreshRaceCourseInfo()"></select></label><label>出走頭数<input id="raceField" type="number" min="1" max="100" step="1" placeholder="10" oninput="resizeEntriesFromField()"></label><label>レース区分<select id="raceGrade" onchange="updatePrizeHint();const m=inferredWeightRule({grade:this.value});if(m)$('raceWeightRule').value=m;refreshWeightPreview()"></select></label><label>斤量区分<select id="raceWeightRule" onchange="refreshWeightPreview()"><option value="">未設定</option><option value="定量">定量（全馬 +4kg）</option><option value="別定A">別定A</option><option value="別定B">別定B</option><option value="別定C">別定C</option></select></label><label>1着賞金（万円）<input type="number" id="raceFirstPrize" min="0" step="0.01" placeholder="未設定" oninput="updatePrizeHint(true)"></label></div><p class="hint" id="raceCourseInfo"></p><p class="hint">斤量はVRAの補正値（例：+4kg、-2kg）です。レース直前までの通算獲得賞金（万uma円）を使います。同じ開催日の別レースは登録順を基準とします。未入力の賞金がある場合は「算出不可」。公式値が分かる場合は各馬の手動補正値を優先できます。</p><p class="hint" id="prizeHint">賞金は1着100%、2着40%、3着25%、4着15%、5着10%。未設定は集計対象外。</p><p class="hint">出走頭数を入力すると、その数だけ出走馬の入力欄が自動表示されます。騎手・馬は名前の一部を入力すると登録済み候補を検索できます。上から1着・2着・3着…の順に登録してください。着順は自動設定されます。通過順位は手動入力。上がり3Fは数値・未計測・空欄から選べます。</p><p id="entryCountHint" class="notice">出走頭数を入力してください。</p><div class="panel" style="border-color:#73866d"><h3>📋 結果テキスト → ゲーム掲示板画像（Ver.28）</h3><p class="hint">① Web結果の着順・馬名・騎手・馬主をコピーして貼り付け → ② 確認表を作成 → ③ ゲーム掲示板画像から走破タイム・上がり3Fだけ追加します。掲示板画像から馬名や騎手、馬主を自動で書き換えることはありません。OCRで読めた騎手名は照合用に表示します。</p><label>① Web結果一覧テキスト<textarea id="ocrWebText" rows="5" placeholder="1 ナスブラウニー 小雨xiaoyu 小雨xiaoyu"></textarea></label><div class="actions"><button class="primary" onclick="previewOcrText()">① テキストから確認表を作る</button></div><div class="fields"><label>② ゲーム掲示板画像（走破タイム・上がり3F）<input type="file" id="ocrBoardImage" accept="image/*"></label><label>掲示板OCRテキスト（必要なら修正）<textarea id="ocrBoardText" rows="5" placeholder="1位 2分05秒93 上がり3F 34.56 / 未計測"></textarea></label></div><div class="actions"><button onclick="readRaceImages()">② 掲示板画像からタイムを読み取る</button><button onclick="previewOcrText()">修正したテキストを再確認</button></div><p id="ocrStatus" class="notice"></p><p class="hint">OCRの着順数字は誤読されやすいため、掲示板の上からの順番を1着、2着…として扱います。走破タイムのない馬は空欄のまま保持します。上がり3Fは「34.56」のような秒数、または「未計測」を指定できます。数値のみを比較してレース上がり最速を自動表示します。OCR結果は保存前に必ず確認してください。</p><div id="ocrPreview"></div></div><div id="entries"></div><div class="actions"><button class="primary" onclick="saveRace()">このレースを保存</button><button onclick="closeEditor()">キャンセル</button></div><p class="notice" id="editorNotice"></p></div><div class="panel"><h3>📅 開催日ごとの馬場状態を一括設定</h3><p class="hint">VRAでは同じ開催日のレースに共通の馬場状態を適用します。同じ日の登録済み全レースに一括反映し、後から過去の日付も設定できます。</p><div class="fields"><label>開催日<input id="groundDate" type="date"></label><label>馬場状態<select id="groundValue"><option>良</option><option>稍重</option><option>重</option><option>不良</option><option value="">未設定に戻す</option></select></label></div><div class="actions"><button class="primary" onclick="setDailyGround()">この日のレースに反映</button></div><div id="groundCalendar"></div></div><div class="panel"><div class="fields"><label>検索<input id="raceSearch" placeholder="レース名・騎手・馬" oninput="renderRaces()"></label><label>馬場<select id="raceFilter" onchange="renderRaces()"><option value="全">全馬場</option><option>平芝</option><option>坂芝</option><option>ダート</option></select></label></div><div id="raceList"></div></div></section><section id="raceview" class="page"><div id="raceDetail" class="panel" aria-live="polite"></div></section>
+<section id="races" class="page"><div class="bar"><h2>各レース</h2><button class="primary" onclick="newRace()">＋ レースを登録</button></div><div class="panel" id="resultMdImporter" style="border:2px solid #d5b77a">
+<h3>📥 レース結果Markdown取込（確認専用）</h3>
+<p class="hint">結果一覧のMarkdown表を貼り付け。<b>読み込み・プレビューだけでは登録されません。</b> 馬名・馬主・騎手・着順・上がり3Fを確認してから、別途レース入力に転記できます。</p>
+<textarea id="resultMdInput" rows="6" style="width:100%;resize:vertical" placeholder="| 20261209 | 12月9日〇【平安競馬場】... | 2026/12/09 | R03 | 3 | G3 カトレアカップ《ダート》 | 3 | グレボリーキャット暴【号】 | ぎんねこ851 | 東雲れいあ | 1 | ..."></textarea>
+<div class="actions" style="margin-top:10px"><button class="primary" onclick="resultMdRead()">🔎 表を読み取って確認</button><button onclick="document.getElementById('resultMdInput').value='';document.getElementById('resultMdOutput').innerHTML='';resultMdData=null;">クリア</button></div>
+<p class="notice" id="resultMdStatus" aria-live="polite">未読み込み。公式戦績への反映は行いません。</p><div id="resultMdOutput"></div>
+</div><div class="panel hide" id="raceEditor"><div class="bar"><h3 id="editorTitle">レース入力</h3><button onclick="closeEditor()">閉じる</button></div><div class="fields"><label>開催日<input type="date" id="raceDate"></label><label>レース名<input id="raceName" placeholder="例：第1回 東京杯 GIII"></label><label>競馬場<select id="raceCourse" onchange="updateCourseSelect('raceCourse','raceSurface','raceDistance')"></select></label><label>馬場<select id="raceSurface" onchange="updateDistanceSelect('raceCourse','raceSurface','raceDistance')"></select></label><label>馬場状態<select id="raceGround"><option value="">未設定</option><option>良</option><option>稍重</option><option>重</option><option>不良</option></select></label><label>コース・距離<select id="raceDistance" onchange="refreshRaceCourseInfo()"></select></label><label>出走頭数<input id="raceField" type="number" min="1" max="100" step="1" placeholder="10" oninput="resizeEntriesFromField()"></label><label>レース区分<select id="raceGrade" onchange="updatePrizeHint();const m=inferredWeightRule({grade:this.value});if(m)$('raceWeightRule').value=m;refreshWeightPreview()"></select></label><label>斤量区分<select id="raceWeightRule" onchange="refreshWeightPreview()"><option value="">未設定</option><option value="定量">定量（全馬 +4kg）</option><option value="別定A">別定A</option><option value="別定B">別定B</option><option value="別定C">別定C</option></select></label><label>1着賞金（万円）<input type="number" id="raceFirstPrize" min="0" step="0.01" placeholder="未設定" oninput="updatePrizeHint(true)"></label></div><p class="hint" id="raceCourseInfo"></p><p class="hint">斤量はVRAの補正値（例：+4kg、-2kg）です。レース直前までの通算獲得賞金（万uma円）を使います。同じ開催日の別レースは登録順を基準とします。未入力の賞金がある場合は「算出不可」。公式値が分かる場合は各馬の手動補正値を優先できます。</p><p class="hint" id="prizeHint">賞金は1着100%、2着40%、3着25%、4着15%、5着10%。未設定は集計対象外。</p><p class="hint">出走頭数を入力すると、その数だけ出走馬の入力欄が自動表示されます。騎手・馬は名前の一部を入力すると登録済み候補を検索できます。上から1着・2着・3着…の順に登録してください。着順は自動設定されます。通過順位は手動入力。上がり3Fは数値・未計測・空欄から選べます。</p><p id="entryCountHint" class="notice">出走頭数を入力してください。</p><div class="panel" style="border-color:#73866d"><h3>📋 結果テキスト → ゲーム掲示板画像（Ver.28）</h3><p class="hint">① Web結果の着順・馬名・騎手・馬主をコピーして貼り付け → ② 確認表を作成 → ③ ゲーム掲示板画像から走破タイム・上がり3Fだけ追加します。掲示板画像から馬名や騎手、馬主を自動で書き換えることはありません。OCRで読めた騎手名は照合用に表示します。</p><label>① Web結果一覧テキスト<textarea id="ocrWebText" rows="5" placeholder="1 ナスブラウニー 小雨xiaoyu 小雨xiaoyu"></textarea></label><div class="actions"><button class="primary" onclick="previewOcrText()">① テキストから確認表を作る</button></div><div class="fields"><label>② ゲーム掲示板画像（走破タイム・上がり3F）<input type="file" id="ocrBoardImage" accept="image/*"></label><label>掲示板OCRテキスト（必要なら修正）<textarea id="ocrBoardText" rows="5" placeholder="1位 2分05秒93 上がり3F 34.56 / 未計測"></textarea></label></div><div class="actions"><button onclick="readRaceImages()">② 掲示板画像からタイムを読み取る</button><button onclick="previewOcrText()">修正したテキストを再確認</button></div><p id="ocrStatus" class="notice"></p><p class="hint">OCRの着順数字は誤読されやすいため、掲示板の上からの順番を1着、2着…として扱います。走破タイムのない馬は空欄のまま保持します。上がり3Fは「34.56」のような秒数、または「未計測」を指定できます。数値のみを比較してレース上がり最速を自動表示します。OCR結果は保存前に必ず確認してください。</p><div id="ocrPreview"></div></div><div id="entries"></div><div class="actions"><button class="primary" onclick="saveRace()">このレースを保存</button><button onclick="closeEditor()">キャンセル</button></div><p class="notice" id="editorNotice"></p></div><div class="panel"><h3>📅 開催日ごとの馬場状態を一括設定</h3><p class="hint">VRAでは同じ開催日のレースに共通の馬場状態を適用します。同じ日の登録済み全レースに一括反映し、後から過去の日付も設定できます。</p><div class="fields"><label>開催日<input id="groundDate" type="date"></label><label>馬場状態<select id="groundValue"><option>良</option><option>稍重</option><option>重</option><option>不良</option><option value="">未設定に戻す</option></select></label></div><div class="actions"><button class="primary" onclick="setDailyGround()">この日のレースに反映</button></div><div id="groundCalendar"></div></div><div class="panel"><div class="fields"><label>検索<input id="raceSearch" placeholder="レース名・騎手・馬" oninput="renderRaces()"></label><label>馬場<select id="raceFilter" onchange="renderRaces()"><option value="全">全馬場</option><option>平芝</option><option>坂芝</option><option>ダート</option></select></label></div><div id="raceList"></div></div></section><section id="raceview" class="page"><div id="raceDetail" class="panel" aria-live="polite"></div></section>
 
 <section id="resultsPaper" class="page">
  <div class="bar"><h2>📰 レース結果新聞・書き出し</h2><span class="sub">Ver.37 / JPEG・PNG画像・一括ZIP対応</span></div>
@@ -1722,5 +1728,75 @@ document.addEventListener('DOMContentLoaded',()=>{
  }
 });
 })();
+</script>
+<script id="result-md-2026">
+/* Stage-only importer. This block never writes shared data. */
+var resultMdData=null;
+function resultMdSplit(line){
+ var sep=line.includes('|')?'|':line.includes('｜')?'｜':'';
+ if(!sep)return line.includes('\t')?line.split('\t').map(x=>x.trim()):[];
+ var a=line.split(sep==='|'?/(?<!\\)\|/u:/｜/u).map(x=>x.trim().replace(/\\\|/g,'|'));
+ if(a[0]==='')a.shift();if(a[a.length-1]==='')a.pop();return a;
+}
+function resultMdParse(txt){
+ var records=[],warnings=[],meta=null;
+ String(txt||'').split(/\r?\n/).forEach(function(line,i){
+  var a=resultMdSplit(line.trim());
+  if(!a.length||a.every(x=>/^[\s\-:]+$/.test(x))||a.includes('結果キー'))return;
+  var r=a.findIndex(x=>/^R\d{1,3}$/i.test(x));
+  var base=r>=0?r+2:0;
+  var title=a[base]||'',number=a[base+1]||'',horse=a[base+2]||'',owner=a[base+3]||'',jockey=a[base+4]||'',rank=a[base+5]||'';
+  if(!/^\d+$/.test(number)||!/^\d+$/.test(rank)||!horse||!jockey)return;
+  var raw3=r>=0?(a[r+25]||'').trim():'';
+  var m=/^(\d{1,2})\s*秒\s*(\d{1,2})$/.exec(raw3);
+  var agari=m?Number(m[1])+Number(m[2])/100:(/^\d{1,2}(?:\.\d{1,2})?$/.test(raw3)?Number(raw3):null);
+  var row={rank:Number(rank),number:Number(number),horse:predHorseClean(horse),owner:owner.trim(),jockey:jockey.trim(),agari,agariRaw:raw3};
+  records.push(row);
+  if(!meta){
+   var event=r>=0?(a[1]||''):'';
+   var course=COURSE_NAMES.find(c=>event.includes(c))||((/【([^】]*競馬場)】/.exec(event)||[])[1]||'');
+   var date=(r>=1?a[r-1]:'').replace(/\//g,'-');
+   var surface=/《ダート》/.test(title)?'ダート':/《芝》/.test(title)?'芝':'';
+   var prize=r>=0?Number(a[r+15]):null,grade=r>=0?(a[r+17]||''):'';
+   meta={title,date,course,surface,grade,prize:Number.isFinite(prize)?prize:null};
+  }else if(meta.title!==title)warnings.push((i+1)+'行目：ほかのレース名が混在しています');
+ });
+ records.sort((a,b)=>a.rank-b.rank);
+ var seen=new Set(),horseSeen=new Set();
+ records.forEach(x=>{if(seen.has(x.rank))warnings.push('着順重複 '+x.rank);seen.add(x.rank);if(horseSeen.has(x.horse))warnings.push('馬名重複 '+x.horse);horseSeen.add(x.horse);});
+ if(records.length&&records.some((x,i)=>x.rank!==i+1))warnings.push('着順に欠番あり');
+ if(records.length)warnings.push('距離・馬場状態・走破タイムは表だけでは確定しません。保存前に確認してください');
+ return {records,meta,warnings};
+}
+function resultMdRead(){
+ var d=resultMdParse(document.getElementById('resultMdInput').value);
+ resultMdData=d.records.length?d:null;
+ var status=document.getElementById('resultMdStatus'),out=document.getElementById('resultMdOutput');
+ if(!resultMdData){status.textContent='❌ 読み取れませんでした。R03、レース名、馬番、馬名、馬主、騎手、着順を含む結果表を貼り付けてね。';out.innerHTML='';return;}
+ status.textContent='✅ '+d.records.length+'頭を読み取りました。まだ一切登録していません。';
+ var m=d.meta||{};
+ var rows=d.records.map(x=>'<tr><td>'+x.rank+'</td><td>'+x.number+'</td><td>'+esc(x.horse)+'</td><td>'+esc(x.owner)+'</td><td>'+esc(x.jockey)+'</td><td>'+esc(x.agari==null?x.agariRaw||'—':x.agari.toFixed(2)+'秒')+'</td><td>'+(db.horses.includes(x.horse)?'登録馬':'未登録馬')+'・'+(canonicalJockey(x.jockey)?'騎手照合':'騎手要確認')+'</td></tr>').join('');
+ out.innerHTML='<h4 style="margin-top:14px">'+esc(m.title||'レース名未判定')+' — '+d.records.length+'頭</h4><p class="hint">開催日 '+esc(m.date||'未確認')+' ／ 競馬場 '+esc(m.course||'未確認')+' ／ 馬場 '+esc(m.surface||'未確認')+' ／ 1着賞金 '+esc(m.prize==null?'未確認':String(m.prize)+'万円')+'</p><div class="tablewrap"><table><thead><tr><th>着順</th><th>馬番</th><th>馬名</th><th>馬主</th><th>騎手</th><th>上がり3F</th><th>照合</th></tr></thead><tbody>'+rows+'</tbody></table></div><p class="hint">'+d.warnings.map(esc).join(' ／ ')+'</p><button class="primary" onclick="resultMdTransfer()">✏️ レース入力欄へ仮転記（保存しない）</button><p class="hint">仮転記後、距離・馬場状態・走破タイムなどを補って最後に保存するまで、公式戦績は変更されません。</p>';
+}
+function resultMdTransfer(){
+ if(!resultMdData)return alert('先に結果を読み取ってね');
+ if(window.__kachuSharedReadOnly)return alert('現在は公開閲覧モード。上部の「ローカル編集に切替」を押してから仮転記してね。');
+ if(!confirm('レース入力欄の未保存内容を置き換えて仮転記しますか？ （まだ保存しません）'))return;
+ var d=resultMdData,m=d.meta||{};newRace();
+ if(m.date)document.getElementById('raceDate').value=m.date;
+ if(m.title)document.getElementById('raceName').value=m.title;
+ if(m.course&&COURSE_NAMES.includes(m.course)){document.getElementById('raceCourse').value=m.course;updateCourseSelect('raceCourse','raceSurface','raceDistance');}
+ if(m.surface&&Array.from(document.getElementById('raceSurface').options).some(o=>o.value===m.surface)){document.getElementById('raceSurface').value=m.surface;updateDistanceSelect('raceCourse','raceSurface','raceDistance');}
+ if(m.grade&&Array.from(document.getElementById('raceGrade').options).some(o=>o.value===m.grade))document.getElementById('raceGrade').value=m.grade;
+ var w=/別定[ABC]/.exec(m.grade||'');document.getElementById('raceWeightRule').value=w?w[0]:'';
+ if(m.prize!=null)document.getElementById('raceFirstPrize').value=m.prize;
+ document.getElementById('raceField').value=d.records.length;
+ draft=d.records.map(x=>{var e=blankEntry();e.horse=exactKnown(x.horse,db.horses)||x.horse;e.jockey=canonicalJockey(x.jockey)||x.jockey;e.agari=x.agari;return e;});
+ pendingOwners={};pendingNewHorses=[];
+ d.records.forEach(x=>{var horse=exactKnown(x.horse,db.horses)||x.horse;var owner=exactKnown(x.owner,db.owners)||x.owner;if(!db.horses.includes(horse)&&!pendingNewHorses.includes(horse))pendingNewHorses.push(horse);if(owner&&(!db.horseOwners[horse]||db.horseOwners[horse]===owner))pendingOwners[horse]=owner;});
+ renumberEntries();renderEntries();updatePrizeHint(true);
+ document.getElementById('editorNotice').textContent='🟡 仮転記のみ・未保存。距離・馬場状態・走破タイム・騎手を確認してから保存してください。';
+ document.getElementById('raceEditor').scrollIntoView({behavior:'smooth'});
+}
 </script>
 </body></html>
