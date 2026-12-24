@@ -1,7 +1,7 @@
 {
   "format": "vrca-racing",
   "version": 10,
-  "exportedAt": "2026-12-10T13:42:43.113Z",
+  "exportedAt": "2026-12-24T16:54:15.596Z",
   "data": {
     "races": [
       {
@@ -6181,6 +6181,988 @@
             "weightAdjustment": null
           }
         ]
+      },
+      {
+        "id": "my17i3alcax6rss",
+        "date": "2026-11-21",
+        "name": "未勝利戦(別定A)《芝》",
+        "course": "桜坂競馬場",
+        "surface": "芝",
+        "routeInfo": "外回り",
+        "ground": "稍重",
+        "distance": 1600,
+        "field": 6,
+        "grade": "未勝利",
+        "weightRule": "別定A",
+        "firstPrize": 400,
+        "entries": [
+          {
+            "id": "my17a4sovsqry3g",
+            "jockey": "小雨xiaoyu",
+            "horse": "フローサプライズλ",
+            "rank": 1,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.43,
+            "time": 89.74,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my17a4so1t3ov9t",
+            "jockey": "結月アオバ",
+            "horse": "テラコッタ羅",
+            "rank": 2,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.87,
+            "time": 90.05,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my17a4sovutgw34",
+            "jockey": "東雲れいあ",
+            "horse": "シナシナキャットβ",
+            "rank": 3,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.47,
+            "time": 90.36,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my17a4sobav5p7l",
+            "jockey": "キョンシー",
+            "horse": "エクボックスλ",
+            "rank": 4,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.91,
+            "time": 90.68,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my17a4sonmb43ml",
+            "jockey": "雨乃ユウ",
+            "horse": "テディーラグドール★★★",
+            "rank": 5,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 33.39,
+            "time": 90.78,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my17a4soz3fbgvj",
+            "jockey": "桜月ミヅキ",
+            "horse": "ムーンクロス",
+            "rank": 6,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 33.74,
+            "time": 91.44,
+            "tactic": "",
+            "weightAdjustment": null
+          }
+        ]
+      },
+      {
+        "id": "my18085rgqvr124",
+        "date": "2026-11-21",
+        "name": "500万戦(別定A)《芝》",
+        "course": "桜坂競馬場",
+        "surface": "芝",
+        "routeInfo": "外回り",
+        "ground": "稍重",
+        "distance": 1600,
+        "field": 6,
+        "grade": "特別(500万下)",
+        "weightRule": "別定A",
+        "firstPrize": 800,
+        "entries": [
+          {
+            "id": "my17yhxpkreaivm",
+            "jockey": "Nele-san",
+            "horse": "ムーンアステラリア★★★★",
+            "rank": 1,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.41,
+            "time": 90.93,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my17yhxpgmprs7z",
+            "jockey": "小雨xiaoyu",
+            "horse": "パスジェネシス★★★",
+            "rank": 2,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.35,
+            "time": 91.06,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my17yhxpn6lfq0c",
+            "jockey": "東雲れいあ",
+            "horse": "カナシール★★★",
+            "rank": 3,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.05,
+            "time": 91.15,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my17yhxp1zqg997",
+            "jockey": "YuyaKuga",
+            "horse": "ルチカホワイトレイ",
+            "rank": 4,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.44,
+            "time": 91.25,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my17yhxpagtiikk",
+            "jockey": "RenNeko12",
+            "horse": "ルナステラーΣ",
+            "rank": 5,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 33.38,
+            "time": 91.38,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my17yhxp89nxldi",
+            "jockey": "Sirius.S",
+            "horse": "レーゲンタイガー§",
+            "rank": 6,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.77,
+            "time": 91.43,
+            "tactic": "",
+            "weightAdjustment": null
+          }
+        ]
+      },
+      {
+        "id": "my18fyvpjow3znl",
+        "date": "2026-11-21",
+        "name": "スピリットサークルアニメ化記念杯",
+        "course": "桜坂競馬場",
+        "surface": "ダート",
+        "routeInfo": "未指定",
+        "ground": "稍重",
+        "distance": 1800,
+        "field": 11,
+        "grade": "OP(L)",
+        "weightRule": "別定B",
+        "firstPrize": 1600,
+        "entries": [
+          {
+            "id": "my18crjcqxwuraq",
+            "jockey": "神威ルカ",
+            "horse": "ルナルナセブン豊",
+            "rank": 1,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": null,
+            "time": 101.43,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18crjcpyry15b",
+            "jockey": "雨乃ユウ",
+            "horse": "ナデナデナデナデ★★★",
+            "rank": 2,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.43,
+            "time": 103.19,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18crjcjuralho",
+            "jockey": "小雨xiaoyu",
+            "horse": "デュメルギドラ★★",
+            "rank": 3,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.34,
+            "time": 103.64,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18crjco3ofim1",
+            "jockey": "東雲れいあ",
+            "horse": "カナコイン§",
+            "rank": 4,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.31,
+            "time": 104,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18crjcbqhljdj",
+            "jockey": "YuyaKuga",
+            "horse": "ルチカサンドリヨンλ",
+            "rank": 5,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.13,
+            "time": 104.17,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18crjchuejdfg",
+            "jockey": "Sigure_Mia",
+            "horse": "アグニザッパーλ",
+            "rank": 6,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.03,
+            "time": 104.26,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18crjcb0ms7am",
+            "jockey": "RenNeko12",
+            "horse": "ナデオン",
+            "rank": 7,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 30.86,
+            "time": 104.33,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18crjc1m1uuja",
+            "jockey": "さば煮",
+            "horse": "テディーブラウニーλ",
+            "rank": 8,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.9,
+            "time": 104.35,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18crjcwl6cmfl",
+            "jockey": "きびもち",
+            "horse": "ナデナデスリスリβ",
+            "rank": 9,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.48,
+            "time": 104.37,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18crjcu28lmab",
+            "jockey": "結月アオバ",
+            "horse": "ツキノハリケーンα",
+            "rank": 10,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.09,
+            "time": 104.44,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18crjclcw86ye",
+            "jockey": "Nele-san",
+            "horse": "カオスストーム★★★",
+            "rank": 11,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.37,
+            "time": 104.63,
+            "tactic": "",
+            "weightAdjustment": null
+          }
+        ]
+      },
+      {
+        "id": "my18n31dyzdpmzx",
+        "date": "2026-11-21",
+        "name": "未勝利戦(別定A)《ダート》",
+        "course": "桜坂競馬場",
+        "surface": "ダート",
+        "routeInfo": "未指定",
+        "ground": "稍重",
+        "distance": 1800,
+        "field": 6,
+        "grade": "未勝利",
+        "weightRule": "別定A",
+        "firstPrize": 400,
+        "entries": [
+          {
+            "id": "my18lgecg5y9bdm",
+            "jockey": "小雨xiaoyu",
+            "horse": "パルティータ♪",
+            "rank": 1,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.03,
+            "time": 102.96,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18lgec1mkult9",
+            "jockey": "東雲れいあ",
+            "horse": "ユーフォリア",
+            "rank": 2,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.84,
+            "time": 103.32,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18lgecvzlkigi",
+            "jockey": "YuyaKuga",
+            "horse": "フローデイジー",
+            "rank": 3,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.85,
+            "time": 103.51,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18lgecq8t9lvc",
+            "jockey": "Nele-san",
+            "horse": "TheCosmicPuppetsΣ",
+            "rank": 4,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.42,
+            "time": 103.6,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18lgecrzzs7ah",
+            "jockey": "雨乃ユウ",
+            "horse": "サバノアシタΣ",
+            "rank": 5,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 33.88,
+            "time": 104.35,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18lgectijxpai",
+            "jockey": "カイ＿声帯損傷中",
+            "horse": "クロスウィザードΣ",
+            "rank": 6,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 34.26,
+            "time": 105.2,
+            "tactic": "",
+            "weightAdjustment": null
+          }
+        ]
+      },
+      {
+        "id": "my18x24oab62xnc",
+        "date": "2026-11-22",
+        "name": "未勝利戦(別定A)《芝》",
+        "course": "桜坂競馬場",
+        "surface": "芝",
+        "routeInfo": "内回り",
+        "ground": "稍重",
+        "distance": 1200,
+        "field": 7,
+        "grade": "未勝利",
+        "weightRule": "別定A",
+        "firstPrize": 400,
+        "entries": [
+          {
+            "id": "my18rvg9s4eqbmq",
+            "jockey": "東雲れいあ",
+            "horse": "シナシナキャットβ",
+            "rank": 1,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.66,
+            "time": 69.7,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18rvg91p9ghf8",
+            "jockey": "小雨xiaoyu",
+            "horse": "シュベルトゲベール豊",
+            "rank": 2,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.45,
+            "time": 70.02,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18rvg91mnr2v8",
+            "jockey": "Haru_0110",
+            "horse": "アグニトマホークΣ",
+            "rank": 3,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.48,
+            "time": 70.09,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18rvg9f0lqqj1",
+            "jockey": "なぎっちゅ。",
+            "horse": "ScoopRuler★★★",
+            "rank": 4,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.75,
+            "time": 70.32,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18rvg91oematx",
+            "jockey": "Nele-san",
+            "horse": "タヌキトペプシトλ",
+            "rank": 5,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.58,
+            "time": 70.37,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18rvg936cheg2",
+            "jockey": "RuM-らむ-",
+            "horse": "DuoRequiem♪",
+            "rank": 6,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.72,
+            "time": 70.43,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my18rvg93a4zv2h",
+            "jockey": "Sirius.S",
+            "horse": "レーゲンタイガー§",
+            "rank": 7,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 33.17,
+            "time": 70.49,
+            "tactic": "",
+            "weightAdjustment": null
+          }
+        ]
+      },
+      {
+        "id": "my19423sm4bud5g",
+        "date": "2026-11-22",
+        "name": "初雪ステークス",
+        "course": "桜坂競馬場",
+        "surface": "ダート",
+        "routeInfo": "未指定",
+        "ground": "稍重",
+        "distance": 1400,
+        "field": 8,
+        "grade": "OP(別定A)",
+        "weightRule": "別定A",
+        "firstPrize": 800,
+        "entries": [
+          {
+            "id": "my192u8c5eq33ld",
+            "jockey": "なぎっちゅ。",
+            "horse": "アグニザッパーλ",
+            "rank": 1,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.69,
+            "time": 78.33,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my192u8cmabaanq",
+            "jockey": "結月アオバ",
+            "horse": "ツキノハリケーンα",
+            "rank": 2,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.06,
+            "time": 78.41,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my192u8cx3ookeq",
+            "jockey": "東雲れいあ",
+            "horse": "レイアーキャット羅",
+            "rank": 3,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.22,
+            "time": 78.63,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my192u8chdjji6b",
+            "jockey": "RenNeko12",
+            "horse": "ナデオン",
+            "rank": 4,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31,
+            "time": 78.72,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my192u8caty9cb1",
+            "jockey": "YuyaKuga",
+            "horse": "ルチカサンドリヨンλ",
+            "rank": 5,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.85,
+            "time": 78.73,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my192u8cgtl4w7a",
+            "jockey": "Nele-san",
+            "horse": "TheCosmicPuppetsΣ",
+            "rank": 6,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.96,
+            "time": 79.06,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my192u8cevyv27j",
+            "jockey": "小雨xiaoyu",
+            "horse": "コスノテイオーΣ",
+            "rank": 7,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 33.34,
+            "time": 79.06,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my192u8cfhzcr6i",
+            "jockey": "雨乃ユウ",
+            "horse": "レーゲンニシグモ",
+            "rank": 8,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 33.34,
+            "time": 79.18,
+            "tactic": "",
+            "weightAdjustment": null
+          }
+        ]
+      },
+      {
+        "id": "my19epii5gybkh0",
+        "date": "2026-11-22",
+        "name": "ボジョレーヌーヴォーカップ",
+        "course": "桜坂競馬場",
+        "surface": "芝",
+        "routeInfo": "内回り",
+        "ground": "稍重",
+        "distance": 1200,
+        "field": 13,
+        "grade": "GIII",
+        "weightRule": "別定B",
+        "firstPrize": 4000,
+        "entries": [
+          {
+            "id": "my19bwobuiynh1q",
+            "jockey": "神威ルカ",
+            "horse": "LunaLuminous¶",
+            "rank": 1,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": null,
+            "time": 64.86,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my19bwobnv4jyk1",
+            "jockey": "結月アオバ",
+            "horse": "エンジェルガーデン§",
+            "rank": 2,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.01,
+            "time": 65.01,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my19bwob8cfsckw",
+            "jockey": "小雨xiaoyu",
+            "horse": "ナスアダマスΩ",
+            "rank": 3,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.89,
+            "time": 65.89,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my19bwobbgp34ug",
+            "jockey": "siyuu007",
+            "horse": "フロートゥルーラブΣ",
+            "rank": 4,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.04,
+            "time": 66.04,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my19bwobj05e17h",
+            "jockey": "YuyaKuga",
+            "horse": "ルチカドレミコード★★",
+            "rank": 5,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.13,
+            "time": 66.13,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my19bwobuxum8uh",
+            "jockey": "なぎっちゅ。",
+            "horse": "test",
+            "rank": 6,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.56,
+            "time": 66.56,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my19bwob9wytm1b",
+            "jockey": "東雲れいあ",
+            "horse": "シノレーキャット",
+            "rank": 7,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.53,
+            "time": 66.53,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my19bwobxvuf60h",
+            "jockey": "雨乃ユウ",
+            "horse": "ナデナデスリスリβ",
+            "rank": 8,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.52,
+            "time": 66.52,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my19bwobk590hzf",
+            "jockey": "Sigure_Mia",
+            "horse": "GlanFictionΨ",
+            "rank": 9,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.04,
+            "time": 66.04,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my19bwob1kcmzk8",
+            "jockey": "RenNeko12",
+            "horse": "ルナステラーΣ",
+            "rank": 10,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.79,
+            "time": 66.79,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my19bwobf12ac09",
+            "jockey": "PASTAKU(ぱすたく)",
+            "horse": "パスジェネシス★★★",
+            "rank": 11,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.57,
+            "time": 66.36,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my19bwob8sx6kjw",
+            "jockey": "キョンシー",
+            "horse": "Outsight努",
+            "rank": 12,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 30.48,
+            "time": 66.49,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my19bwob21x8tow",
+            "jockey": "Sirius.S",
+            "horse": "Neargo",
+            "rank": 13,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.12,
+            "time": 66.72,
+            "tactic": "",
+            "weightAdjustment": null
+          }
+        ]
+      },
+      {
+        "id": "my19l05wmmv7cxv",
+        "date": "2026-11-22",
+        "name": "未勝利戦(別定A)《ダート》",
+        "course": "桜坂競馬場",
+        "surface": "ダート",
+        "routeInfo": "未指定",
+        "ground": "稍重",
+        "distance": 1400,
+        "field": 4,
+        "grade": "未勝利",
+        "weightRule": "別定A",
+        "firstPrize": 400,
+        "entries": [
+          {
+            "id": "my19k5daucjzlbo",
+            "jockey": "東雲れいあ",
+            "horse": "ユーフォリア",
+            "rank": 1,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 31.39,
+            "time": 77.82,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my19k5dajbj7y1z",
+            "jockey": "Nele-san",
+            "horse": "F1GTaRm豊",
+            "rank": 2,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 32.16,
+            "time": 78.16,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my19k5dat6612xo",
+            "jockey": "雨乃ユウ",
+            "horse": "サバノアシタΣ",
+            "rank": 3,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 33.37,
+            "time": 79.04,
+            "tactic": "",
+            "weightAdjustment": null
+          },
+          {
+            "id": "my19k5dakv36gc7",
+            "jockey": "カイ＿声帯損傷中",
+            "horse": "クロスウィザードΣ",
+            "rank": 4,
+            "p2": null,
+            "pm": null,
+            "p3": null,
+            "p4": null,
+            "agari": 34.04,
+            "time": 79.56,
+            "tactic": "",
+            "weightAdjustment": null
+          }
+        ]
       }
     ],
     "jockeys": [
@@ -6544,6 +7526,23 @@
             "date": "2026-10-28",
             "milestone": 5,
             "source": "venue-v30"
+          },
+          {
+            "id": "venue-ケンターキー競馬場-veteran",
+            "title": "ケンターキーの歴戦馬",
+            "reason": "ケンターキー競馬場で5走以上",
+            "date": "2026-11-21",
+            "milestone": 10,
+            "source": "venue-v30"
+          },
+          {
+            "id": "race-10",
+            "title": "砂塵の萌芽の勝利の旗手",
+            "reason": "ダートで「勝利」1回以上（該当1回／対象6走）",
+            "catalogId": "wins-dirt-1",
+            "milestone": 10,
+            "date": "2026-11-21",
+            "source": "catalog-v16"
           }
         ],
         "activeId": "special-era-beginning"
@@ -6632,6 +7631,14 @@
             "date": "2026-11-01",
             "milestone": 5,
             "source": "venue-v30"
+          },
+          {
+            "id": "venue-桜坂競馬場-record",
+            "title": "桜坂の刻印",
+            "reason": "桜坂競馬場で現コースレコード保持",
+            "date": "2026-11-01",
+            "milestone": 5,
+            "source": "venue-v30"
           }
         ],
         "activeId": "race-5"
@@ -6673,6 +7680,39 @@
             "catalogId": "corner3-recent-2",
             "milestone": 5,
             "date": "2026-11-04",
+            "source": "catalog-v16"
+          },
+          {
+            "id": "venue-ケンターキー競馬場-veteran",
+            "title": "ケンターキーの歴戦馬",
+            "reason": "ケンターキー競馬場で5走以上",
+            "date": "2026-11-21",
+            "milestone": 10,
+            "source": "venue-v30"
+          },
+          {
+            "id": "venue-桜坂競馬場-first",
+            "title": "桜坂の勝者",
+            "reason": "桜坂競馬場で初勝利",
+            "date": "2026-11-21",
+            "milestone": 10,
+            "source": "venue-v30"
+          },
+          {
+            "id": "venue-桜坂競馬場-record",
+            "title": "桜坂の刻印",
+            "reason": "桜坂競馬場で現コースレコード保持",
+            "date": "2026-11-21",
+            "milestone": 10,
+            "source": "venue-v30"
+          },
+          {
+            "id": "race-10",
+            "title": "桜坂の萌芽の勝利の旗手",
+            "reason": "桜坂競馬場で「勝利」1回以上（該当1回／対象2走）",
+            "catalogId": "wins-venue3-1",
+            "milestone": 10,
+            "date": "2026-11-21",
             "source": "catalog-v16"
           }
         ],
@@ -6766,9 +7806,18 @@
             "milestone": 5,
             "date": "2026-11-07",
             "source": "catalog-v16"
+          },
+          {
+            "id": "race-10",
+            "title": "明日を拓く新星",
+            "reason": "10走達成。これからの活躍を期待",
+            "catalogId": "fallback",
+            "milestone": 10,
+            "date": "2026-11-22",
+            "source": "catalog-v16"
           }
         ],
-        "activeId": "race-5"
+        "activeId": "race-10"
       },
       "TheCosmicPuppetsΣ": {
         "items": [
@@ -6779,6 +7828,23 @@
             "catalogId": "fallback",
             "milestone": 5,
             "date": "2026-11-07",
+            "source": "catalog-v16"
+          },
+          {
+            "id": "venue-ケンターキー競馬場-veteran",
+            "title": "ケンターキーの歴戦馬",
+            "reason": "ケンターキー競馬場で5走以上",
+            "date": "2026-11-22",
+            "milestone": 10,
+            "source": "venue-v30"
+          },
+          {
+            "id": "race-10",
+            "title": "砂塵の熟練の掲示板の番人",
+            "reason": "ダートで「5着以内」3回以上（該当3回／対象9走）",
+            "catalogId": "board-dirt-2",
+            "milestone": 10,
+            "date": "2026-11-22",
             "source": "catalog-v16"
           }
         ],
@@ -6887,6 +7953,31 @@
             "catalogId": "corner5-recent-1",
             "milestone": 5,
             "date": "2026-11-11",
+            "source": "catalog-v16"
+          },
+          {
+            "id": "venue-桜坂競馬場-first",
+            "title": "桜坂の勝者",
+            "reason": "桜坂競馬場で初勝利",
+            "date": "2026-11-22",
+            "milestone": 10,
+            "source": "venue-v30"
+          },
+          {
+            "id": "venue-桜坂競馬場-record",
+            "title": "桜坂の刻印",
+            "reason": "桜坂競馬場で現コースレコード保持",
+            "date": "2026-11-22",
+            "milestone": 10,
+            "source": "venue-v30"
+          },
+          {
+            "id": "race-10",
+            "title": "短距離の伝説の掲示板の連星",
+            "reason": "1600m以下で「連続5着以内」4回以上（該当5回／対象7走）",
+            "catalogId": "boardStreak-short-4",
+            "milestone": 10,
+            "date": "2026-11-22",
             "source": "catalog-v16"
           }
         ],
@@ -7201,6 +8292,100 @@
           }
         ],
         "activeId": "race-5"
+      },
+      "エクボックスλ": {
+        "items": [
+          {
+            "id": "race-5",
+            "title": "雨脚の極致の掲示板の番人",
+            "reason": "稍重・重・不良で「5着以内」3回以上（該当3回／対象3走）",
+            "catalogId": "board-wet-3",
+            "milestone": 5,
+            "date": "2026-11-21",
+            "source": "catalog-v16"
+          }
+        ],
+        "activeId": "race-5"
+      },
+      "テディーラグドール★★★": {
+        "items": [
+          {
+            "id": "race-5",
+            "title": "明日を拓く新星",
+            "reason": "5走達成。これからの活躍を期待",
+            "catalogId": "fallback",
+            "milestone": 5,
+            "date": "2026-11-21",
+            "source": "catalog-v16"
+          }
+        ],
+        "activeId": "race-5"
+      },
+      "テディーブラウニーλ": {
+        "items": [
+          {
+            "id": "race-5",
+            "title": "ケンターキーの萌芽の直線の強襲者",
+            "reason": "ケンターキー競馬場で「4角からゴールまで3番手以上進出」2回以上（該当2回／対象3走）",
+            "catalogId": "stretch-venue2-1",
+            "milestone": 5,
+            "date": "2026-11-21",
+            "source": "catalog-v16"
+          }
+        ],
+        "activeId": "race-5"
+      },
+      "レイアーキャット羅": {
+        "items": [
+          {
+            "id": "venue-とりのす競馬場-first",
+            "title": "とりのすの勝者",
+            "reason": "とりのす競馬場で初勝利",
+            "date": "2026-11-22",
+            "milestone": 5,
+            "source": "venue-v30"
+          },
+          {
+            "id": "race-5",
+            "title": "近走の萌芽の逃走の王道",
+            "reason": "直近5走で「4角先頭から勝利」1回以上（該当1回／対象5走）",
+            "catalogId": "wire-recent-1",
+            "milestone": 5,
+            "date": "2026-11-22",
+            "source": "catalog-v16"
+          }
+        ],
+        "activeId": "race-5"
+      },
+      "エンジェルガーデン§": {
+        "items": [
+          {
+            "id": "venue-とりのす競馬場-board",
+            "title": "とりのすの常連",
+            "reason": "とりのす競馬場で掲示板3回以上",
+            "date": "2026-11-22",
+            "milestone": 5,
+            "source": "venue-v30"
+          },
+          {
+            "id": "venue-トンキョー競馬場-first",
+            "title": "トンキョーの勝者",
+            "reason": "トンキョー競馬場で初勝利",
+            "date": "2026-11-22",
+            "milestone": 5,
+            "source": "venue-v30"
+          },
+          {
+            "id": "race-5",
+            "title": "中距離の萌芽の勝利の旗手",
+            "reason": "1801〜2200mで「勝利」1回以上（該当1回／対象3走）",
+            "catalogId": "wins-middle-1",
+            "milestone": 5,
+            "date": "2026-11-22",
+            "source": "catalog-v16"
+          }
+        ],
+        "activeId": "venue-とりのす競馬場-board"
       }
     },
     "bloodlines": {
